@@ -2,7 +2,6 @@
 <h3 align="center">AI/ML Engineer | Deep Learning | Computer Vision | Multimodal AI</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Ananyajaiswal1236&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" alt="Profile views" />
   <img src="https://img.shields.io/github/followers/Ananyajaiswal1236?label=Followers&style=for-the-badge&color=blue" alt="Followers" />
   <img src="https://img.shields.io/badge/Focus-Artificial%20Intelligence-8A2BE2?style=for-the-badge" alt="AI Focus" />
   <img src="https://img.shields.io/badge/Location-India-FF9933?style=for-the-badge" alt="Location" />
