@@ -153,10 +153,7 @@ Exploring multimodal approaches that combine visual and textual information for 
   <img src="https://ghchart.rshah.org/0e75b6/Ananyajaiswal1236" alt="GitHub Contribution Graph" width="100%" />
 </p>
 
-<h3 align="center">🐍 Watch My Contributions Come to Life!</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Ananyajaiswal1236/Ananyajaiswal1236/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
-</p>
+
 
 ---
 
